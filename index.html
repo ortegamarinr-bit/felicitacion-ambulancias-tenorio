@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10233a">
+  <meta name="description" content="Una felicitación navideña para el equipo de ambulancias: gracias por cada guardia, cada gesto y cada compañero.">
+  <title>Felices fiestas, equipo</title>
+  <style>
+    :root{color-scheme:dark;--navy:#0a1728;--blue:#173657;--ice:#e9f4f4;--red:#f35a62;--mint:#9edfd1;--gold:#ffcf77;--muted:#b6c8d0}
+    *{box-sizing:border-box}
+    html{min-height:100%;scroll-behavior:smooth}
+    body{margin:0;min-height:100vh;overflow-x:hidden;background:radial-gradient(ellipse at 50% 5%,#1d4161 0,#10263e 34%,var(--navy) 76%);color:var(--ice);font-family:system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.6}
+    .snow{position:fixed;inset:0;pointer-events:none;opacity:.5;background-image:radial-gradient(2px 2px at 11% 18%,#fff 98%,transparent),radial-gradient(2px 2px at 74% 12%,#fff 98%,transparent),radial-gradient(1.5px 1.5px at 43% 38%,#fff 98%,transparent),radial-gradient(2px 2px at 88% 55%,#fff 98%,transparent),radial-gradient(1.5px 1.5px at 21% 72%,#fff 98%,transparent),radial-gradient(2px 2px at 59% 82%,#fff 98%,transparent);background-size:310px 260px;animation:drift 18s linear infinite}
+    @keyframes drift{to{background-position:0 260px}}
+    .wrap{position:relative;width:min(100% - 32px,960px);margin:0 auto}
+    header{padding:24px 0;display:flex;align-items:center;justify-content:space-between;gap:14px;color:#d4e4e9;font-size:13px;letter-spacing:.04em}
+    .brand{display:flex;align-items:center;gap:10px;font-weight:750}.brand-icon{display:grid;place-items:center;width:34px;height:34px;border:1px solid #ffffff3b;border-radius:11px;background:#ffffff0d;font-size:19px}
+    .tag{border:1px solid #ffffff2b;border-radius:999px;padding:6px 12px;color:#b8cbd5;font-size:11px}
+    main{padding:44px 0 75px;text-align:center}
+    .eyebrow{margin:0 0 14px;color:var(--mint);font-size:11px;font-weight:800;letter-spacing:.2em;text-transform:uppercase}
+    h1{max-width:760px;margin:0 auto;font-family:Georgia,"Times New Roman",serif;font-size:clamp(43px,8vw,82px);font-weight:500;line-height:1.02;letter-spacing:-.045em}
+    h1 span{display:block;color:var(--gold);font-style:italic}
+    .intro{max-width:640px;margin:23px auto 0;color:#d0dfe3;font-size:clamp(16px,2.4vw,19px)}
+    .ambulance-scene{position:relative;height:245px;margin:12px auto 16px;display:grid;place-items:center;overflow:hidden}
+    .halo{position:absolute;width:420px;height:180px;border-radius:50%;background:#a5d9de12;filter:blur(8px)}
+    .road{position:absolute;bottom:15px;width:100%;height:2px;background:linear-gradient(90deg,transparent,#9edfd155,transparent)}
+    .road:after{content:"";position:absolute;left:8%;right:8%;top:10px;height:2px;background:repeating-linear-gradient(90deg,#ffcf7770 0 25px,transparent 25px 48px)}
+    .vehicle{position:relative;width:min(350px,82vw);height:126px;margin-top:24px;border-radius:25px 32px 18px 18px;background:linear-gradient(145deg,#fff16c,#f0d743);box-shadow:0 18px 40px #0006;transform:translateY(-8px)}
+    .vehicle:after{content:"";position:absolute;left:46px;right:-41px;bottom:9px;height:4px;background:#bf4146;z-index:1}
+    .cab{position:absolute;right:-50px;top:21px;width:99px;height:86px;background:#f2d941;clip-path:polygon(0 0,58% 0,100% 44%,100% 100%,0 100%);border-radius:0 17px 4px 0}
+    .windshield{position:absolute;right:-34px;top:31px;width:51px;height:37px;background:#244858;clip-path:polygon(0 0,49% 0,100% 100%,0 100%);z-index:2}
+    .stripe{position:absolute;left:0;right:-42px;top:61px;height:24px;background:repeating-linear-gradient(90deg,#08756b 0 75px,#f2d941 75px 96px);border-top:2px solid #e8edc8;border-bottom:2px solid #e8edc8;z-index:1}
+    .cross{position:absolute;left:130px;top:29px;color:#08756b;font-size:51px;line-height:1;font-weight:900;z-index:2}
+    .label{position:absolute;left:198px;top:42px;color:#a93e42;font-size:9px;font-weight:900;letter-spacing:.08em;z-index:2}
+    .wheel{position:absolute;bottom:-17px;width:48px;height:48px;border:9px solid #d5e0e4;border-radius:50%;background:#13263a;box-shadow:inset 0 0 0 5px #344c5c}.wheel.one{left:52px}.wheel.two{right:11px}
+    .beacon{position:absolute;top:-21px;left:107px;width:48px;height:15px;border-radius:9px 9px 4px 4px;background:#288ed2;box-shadow:0 0 22px #75daef77,0 0 38px #58b8ef66}
+    .spark{position:absolute;color:var(--gold);font-size:21px;animation:twinkle 2.4s ease-in-out infinite}.spark.s1{left:15%;top:35%;animation-delay:.4s}.spark.s2{right:15%;top:29%;font-size:15px}.spark.s3{right:23%;bottom:25%;animation-delay:1s}
+    @keyframes twinkle{50%{opacity:.35;transform:scale(.75) rotate(25deg)}}
+    .thankyou{max-width:690px;margin:22px auto 0;padding:24px 28px;border:1px solid #ffffff21;border-radius:18px;background:#ffffff09;box-shadow:0 18px 65px #0002}
+    .thankyou p{margin:0;color:#dce9ec;font-size:16px}.thankyou strong{color:var(--gold)}
+    button{margin:24px 0 0;padding:13px 22px;border:0;border-radius:999px;background:var(--mint);color:#082239;font:750 14px system-ui;cursor:pointer;box-shadow:0 7px 22px #9edfd12b;transition:transform .18s,background .18s}
+    button:hover{transform:translateY(-2px);background:#b3f0e2}button:focus-visible{outline:3px solid white;outline-offset:4px}
+    .message{margin:20px auto 0;padding:25px 28px;max-width:690px;border-radius:18px;background:#f3f5ef;color:#213247;text-align:left;box-shadow:0 16px 55px #0003;animation:appear .35s ease-out}.message[hidden]{display:none}
+    @keyframes appear{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+    .message h2{margin:0 0 9px;color:#1b4454;font:600 25px Georgia,serif}.message p{margin:8px 0}.signature{margin-top:19px!important;color:#27766d;font-weight:750}
+    footer{padding:20px 0 28px;border-top:1px solid #ffffff18;color:#aabdc7;font-size:11px;display:flex;justify-content:space-between;gap:20px;align-items:center}.footer-heart{color:var(--red)}
+    @media(max-width:560px){header{align-items:flex-start}main{padding-top:27px}.ambulance-scene{height:210px}.vehicle{transform:scale(.83) translateY(-8px)}.thankyou,.message{padding:20px}.tag{max-width:130px;text-align:center}footer{align-items:flex-start;flex-direction:column;gap:6px}}
+    @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition:none!important}}
+  </style>
+</head>
+<body>
+  <div class="snow" aria-hidden="true"></div>
+  <div class="wrap">
+    <header><div class="brand"><span class="brand-icon" aria-hidden="true">🚑</span><span>Un saludo para el equipo</span></div><span class="tag">Con cariño, en estas fiestas</span></header>
+    <main>
+      <p class="eyebrow">A quienes siempre están ahí</p>
+      <h1>Felices fiestas,<span>compañeros</span></h1>
+      <p class="intro">Mientras muchos celebran, nosotros seguimos cuidando, acompañando y llegando cuando hace falta. Esta felicitación es para cada persona que forma parte del equipo.</p>
+      <div class="ambulance-scene" role="img" aria-label="Ilustración de una ambulancia con luces festivas">
+        <div class="halo"></div><span class="spark s1" aria-hidden="true">✦</span><span class="spark s2" aria-hidden="true">✧</span><span class="spark s3" aria-hidden="true">✦</span>
+        <div class="vehicle" aria-hidden="true"><div class="beacon"></div><div class="cab"></div><div class="windshield"></div><div class="stripe"></div><div class="cross">+</div><div class="label">AMBULANCIAS TENORIO</div><div class="wheel one"></div><div class="wheel two"></div></div><div class="road"></div>
+      </div>
+      <section class="thankyou"><p><strong>Gracias</strong> por las guardias compartidas, por echar una mano en los días largos y por el compañerismo que hace más llevadero cada turno.</p></section>
+      <button id="openMessage" type="button" aria-expanded="false" aria-controls="holidayMessage">Abrir mi felicitación ✨</button>
+      <section id="holidayMessage" class="message" hidden>
+        <h2>Para todo el equipo</h2>
+        <p>Os deseo unas fiestas tranquilas, llenas de buenos momentos y de tiempo con quienes más queréis.</p>
+        <p>Que el año que empieza nos traiga salud, fuerza, compañerismo y muchos regresos seguros a casa después de cada turno.</p>
+        <p class="signature">Con cariño,<br><span id="sender">[Tu nombre]</span></p>
+      </section>
+    </main>
+    <footer><span>Hecho con <span class="footer-heart">♥</span> para quienes cuidan de todos.</span><span>Felices fiestas</span></footer>
+  </div>
+  <script>
+    const button=document.getElementById('openMessage');
+    const message=document.getElementById('holidayMessage');
+    button.addEventListener('click',()=>{const isOpen=!message.hidden;message.hidden=isOpen;button.setAttribute('aria-expanded',String(!isOpen));button.textContent=isOpen?'Abrir mi felicitación ✨':'Cerrar felicitación';if(!isOpen)message.scrollIntoView({behavior:'smooth',block:'nearest'});});
+  </script>
+</body>
+</html>
